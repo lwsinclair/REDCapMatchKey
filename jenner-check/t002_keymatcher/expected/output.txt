@@ -1,0 +1,16 @@
+                               Records Matched on KEY01 (Full Last + First[6] + Full DOB)                               
+
+  Obs          LAST_NAME          FIRST_NAME  DATE_OF_BIRTH  RECORD_ID  EPIID
+    1  ORGANA     LEIA    21OCT1956  EPI0002              .          .      .
+    2  SKYWALKER  ANAKIN  25MAY1977  EPI0001              .          .      .
+    3  SOLO       HAN     01JAN1948  EPI0004              .          .      .
+
+                                   Records Unmatched After KEY01 Pass (fed to KEY02)                                    
+
+  Obs          LAST_NAME          FIRST_NAME  DATE_OF_BIRTH  RECORD_ID               KEY01               KEY02          KEY03       KEY09  EPIID
+    1  VADER      ANAKIN  25MAY1977  EPI0003              .          .  VADERANAKIN25MAY1.  VDERANAKI5MAY1977.  ADERAN25MAY1.  VADER25MA.      .
+
+                                                Records Matched on KEY02                                                
+
+No observations in dataset.
+

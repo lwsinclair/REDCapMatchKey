@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T15:55:00Z",
+  "_captured_run_id": "r_019ebc870c72721091ed484ae06f9ce0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote REDCapRawData (4 rows, 3 columns).",
+    "Wrote REDCapKey (4 rows, 20 columns).",
+    "PROC PRINT completed: 4 observations printed, 9 variables",
+    "PROC PRINT completed: 4 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

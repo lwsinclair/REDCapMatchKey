@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_key_generation",
+  "source_file": "code/REDCapEpiMatch_v1.sas",
+  "source_blob_sha": "0456c01368fb54327b1bdca4f9bb11c5b36bc873",
+  "source_commit": "2a30128549565a56808d3e1f4246c8838a047377",
+  "tier": "real_data",
+  "notes": "Exercises the core patient ID key generation DATA step from REDCapEpiMatch_v1.sas. PROC IMPORT from hardcoded XLSX replaced with inline DATALINES mock data (4 patients). UPCASE_ALL macro simplified to avoid DICTIONARY.COLUMNS (not needed in WORK scope). All 13 key engineering expressions run verbatim from the source script."
+}
